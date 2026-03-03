@@ -1,0 +1,11 @@
+#run time input()
+a=int(input("Value1: "))
+b=int(input("Valu2: "))
+print(a+b)
+c=float(input("Value1: "))
+d=float(input("Valu2: "))
+print(c+d)
+x=input("Str1: ")
+y=input("Str2: ")
+print(x+y)
+
